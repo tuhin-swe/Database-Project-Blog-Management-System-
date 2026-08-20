@@ -130,4 +130,4 @@ account's `role`.
 
 ## Demo Video
 
-[Add the demo video link here]
+[Watch the project demo](https://drive.google.com/file/d/1BNpE2dvcVumcnv4EF30Fgh57ROjfuuQG/view?usp=sharing)
