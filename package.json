@@ -1,0 +1,21 @@
+{
+  "name": "blogdb-console-app",
+  "version": "1.0.0",
+  "description": "Console-based blog management system built with Node.js and MySQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "mysql",
+    "blog",
+    "cli"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.9.7"
+  }
+}
